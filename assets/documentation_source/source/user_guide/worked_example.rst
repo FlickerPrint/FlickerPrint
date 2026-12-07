@@ -4,6 +4,7 @@ Worked Example
 ==============
 
 In this page, we will work through an example usecase of FlickerPrint.
+A full protocol is also availabe in `STAR Protocols <https://doi.org/10.1016/j.xpro.2026.104991>`_.
 
 We assume that you have a working installation of FlickerPrint.
 If this is not the case, follow the :ref:`installation` instructions.
